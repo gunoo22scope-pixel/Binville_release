@@ -19,7 +19,7 @@
 
 | 휴지통으로 삭제 | 완전 삭제 (Shift+Del) | 휴지통 비우기 |
 |:---:|:---:|:---:|
-| <img src="images/recycle.gif" width="270" alt="낙하산을 타고 내려오는 파일"> | <img src="images/purge.gif" width="270" alt="마을에 떨어지는 유성"> | <img src="images/empty.gif" width="270" alt="밤하늘의 불꽃놀이"> |
+| <img src="images/recycle.gif" width="220" alt="낙하산을 타고 내려오는 파일"> | <img src="images/purge.gif" width="220" alt="마을에 떨어지는 유성"> | <img src="images/empty.gif" width="220" alt="밤하늘의 불꽃놀이"> |
 | 파일이 낙하산을 타고 내려옵니다 | 유성이 떨어집니다 | 불꽃놀이가 열립니다 |
 
 새 파일을 만들거나, 이름을 바꾸거나, 다른 앱으로 전환해도 조금씩 자랍니다. 점수가 차면 일꾼이 자재를 들고 가서 건물을 짓습니다. 가끔은 점수가 세 배로 터지기도 합니다.
