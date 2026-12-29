@@ -9,24 +9,30 @@
 
 ### [⬇️ 설치 파일 내려받기](https://github.com/gunoo22scope-pixel/Binville_release/releases/latest/download/Binville-Setup.exe)
 
-<img src="images/grow.gif" width="100%" alt="모닥불 하나에서 성이 있는 도시로 자라나는 마을">
+<img src="images/grow.gif" width="100%" alt="새싹 하나에서 도시로 자라나는 마을">
 
 </div>
 
-빈빌은 바탕화면 아이콘 뒤에 사는 픽셀 마을입니다. 따로 조작할 것은 없습니다. 평소처럼 PC를 쓰면 모닥불 하나가 천막, 오두막, 집을 거쳐 도시로 자랍니다.
+빈빌은 바탕화면 아이콘 뒤에 사는 픽셀 마을입니다. 따로 조작할 것은 없습니다. 평소처럼 PC를 쓰면 빈터에 천막과 집이 하나씩 들어서고, 언덕 위에는 그 마을만의 랜드마크가 올라갑니다.
 
 ## 지우면, 자랍니다
 
 | 휴지통으로 삭제 | 완전 삭제 (Shift+Del) | 휴지통 비우기 |
 |:---:|:---:|:---:|
-| <img src="images/recycle.gif" width="220" alt="낙하산을 타고 내려오는 파일"> | <img src="images/purge.gif" width="220" alt="마을에 떨어지는 유성"> | <img src="images/empty.gif" width="220" alt="밤하늘의 불꽃놀이"> |
-| 파일이 낙하산을 타고 내려옵니다 | 유성이 떨어집니다 | 불꽃놀이가 열립니다 |
+| <img src="images/recycle.gif" width="220" alt="파일을 싣고 오는 당나귀 수레"> | <img src="images/purge.gif" width="220" alt="땅에서 솟는 빛기둥"> | <img src="images/empty.gif" width="220" alt="밤하늘의 불꽃놀이"> |
+| 당나귀 수레가 싣고 옵니다 | 땅에서 빛기둥이 솟습니다 | 불꽃놀이가 열립니다 |
 
 새 파일을 만들거나, 이름을 바꾸거나, 다른 앱으로 전환해도 조금씩 자랍니다. 점수가 차면 일꾼이 자재를 들고 가서 건물을 짓습니다. 가끔은 점수가 세 배로 터지기도 합니다.
 
 ## 새로 시작할 때마다 다른 마을
 
 유형, 이름, 크기, 자라는 순서가 무작위로 정해집니다. 떠난 마을은 **마을 기록**에 남습니다.
+
+시작하는 모습부터 다릅니다. 새싹, 난파선, 우물, 빛나는 버섯, 샘, 온천 중 하나에서 출발합니다.
+
+<img src="images/starts.png" width="100%" alt="유형별 시작 모습 6가지: 새싹, 난파선, 우물, 빛나는 버섯, 샘, 온천">
+
+다 자라면 이런 모습이 됩니다.
 
 | | |
 |:---:|:---:|
