@@ -1,0 +1,20 @@
+# 태그가 올라오면 그 커밋에 든 설치 파일로 릴리즈를 만든다
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(sha256sum Binville-Setup.exe | cut -d' ' -f1)" = "$(sed -n 's/^sha256=//p' version.txt | tr -d '\r' | tr A-F a-f)"
+          test "v$(sed -n 's/^version=//p' version.txt | tr -d '\r')" = "$GITHUB_REF_NAME"
+          gh release create "$GITHUB_REF_NAME" Binville-Setup.exe version.txt --verify-tag --latest --title "빈빌 $GITHUB_REF_NAME" --notes-file release_notes.md
